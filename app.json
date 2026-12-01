@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Orbit Ledger",
+    "slug": "orbit-debt-ledger",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "plugins": ["expo-notifications"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#101714"
+      },
+      "package": "com.mfahiz.orbitdebtledger"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d03599b4-c3b1-4e1d-97d1-add1431c8a78"
+      }
+    }
+  }
+}
