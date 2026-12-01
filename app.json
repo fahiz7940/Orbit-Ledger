@@ -2,7 +2,7 @@
   "expo": {
     "name": "Orbit Ledger",
     "slug": "orbit-debt-ledger",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
@@ -12,6 +12,7 @@
     ],
     "plugins": ["expo-notifications"],
     "ios": {
+      "bundleIdentifier": "com.mfahiz.orbitdebtledger",
       "supportsTablet": true
     },
     "android": {

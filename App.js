@@ -15,6 +15,7 @@ import { StatusBar } from "expo-status-bar";
 import Storage from "expo-sqlite/kv-store";
 import { localDay, cents, remaining, validateDebt, debtRecord } from "./ledger";
 import { debtKey, expenseKey, sodhiKey, readRecords, writeRecords } from "./storage";
+import UpdateNotice from "./UpdateNotice";
 import { SodhiDashboard, SodhiDetail, SodhiForm } from "./SodhiScreens";
 import { useSodhiReminders } from "./sodhiReminders";
 import { ExpenseDashboard, ExpenseForm } from "./ExpenseScreens";
@@ -212,6 +213,7 @@ function Screen() {
               />
             )}
           </View>
+          <UpdateNotice />
           {!loaded ? (
             error ? (
               <>
